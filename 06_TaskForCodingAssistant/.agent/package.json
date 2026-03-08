@@ -1,0 +1,15 @@
+{
+  "contributes": {
+    "chatSkills": [
+      {
+        "path": "./skills/array-api_specifications/SKILL.md"
+      },
+      {
+        "path": "./skills/array-api-tests/SKILL.md"
+      },
+      {
+        "path": "./skills/mpmath-library/SKILL.md"
+      }
+    ]
+  }
+}

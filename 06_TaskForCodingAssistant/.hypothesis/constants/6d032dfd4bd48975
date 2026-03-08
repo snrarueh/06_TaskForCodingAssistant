@@ -1,0 +1,4 @@
+# file: C:\Users\ruehl\Documents\python_dash\12_text_copilot\06_TaskForCodingAssistant\06_TaskForCodingAssistant\array_api_tests\array_helpers.py
+# hypothesis_version: 6.151.9
+
+['NaN', 'all', 'any', 'asarray', 'assert_exactly_equal', 'assert_finite', 'assert_integral', 'assert_iseven', 'assert_isinf', 'assert_negative', 'assert_non_zero', 'assert_positive', 'assert_same_sign', 'ceil', 'equal', 'exactly_equal', 'false', 'float64', 'floor', 'full', 'greater', 'infinity', 'iseven', 'isfinite', 'isintegral', 'isnan', 'isnegative', 'isnegzero', 'isodd', 'ispositive', 'isposzero', 'less', 'less_equal', 'logical_and', 'logical_not', 'logical_or', 'mT', 'negative', 'non_zero', 'not_equal', 'notequal', 'one', 'same_sign', 'subtract', 'true', 'where', 'zero', 'π']

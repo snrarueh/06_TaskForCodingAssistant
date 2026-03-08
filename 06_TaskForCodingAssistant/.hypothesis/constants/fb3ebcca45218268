@@ -1,0 +1,4 @@
+# file: C:\Users\ruehl\Documents\python_dash\12_text_copilot\06_TaskForCodingAssistant\06_TaskForCodingAssistant\array_api_tests\hypothesis_helpers.py
+# hypothesis_version: 6.151.9
+
+[-0.5, 0.5, 1.0, 10.0, 1024, '!f', '2022.12', '[Oo]verflow', 'all dtypes undefined', 'allow_infinity', 'allow_nan', 'dtypes', 'elementwise', 'max_value', 'min_dims', 'min_side', 'min_value', 'mpcomplex', 'mpfloat', 'shapes']

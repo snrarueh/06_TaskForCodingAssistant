@@ -1,0 +1,4 @@
+# file: C:\Users\ruehl\Documents\python_dash\12_text_copilot\06_TaskForCodingAssistant\06_TaskForCodingAssistant\multi_prec_array\_dtypes.py
+# hypothesis_version: 6.151.9
+
+[-9223372036854775808, -2147483648, -32768, -128, 127, 128, 255, 256, 512, 32767, 65535, 2147483647, 4294967295, 9223372036854775807, 18446744073709551615, '_is_mp', '_kind', '_name', '_nbits', '_py_type', 'bool', 'complex floating', 'complex128', 'complex64', 'f', 'float32', 'float64', 'int16', 'int32', 'int64', 'int8', 'mpcomplex', 'mpfloat', 'real floating', 'signed integer', 'uint16', 'uint32', 'uint64', 'uint8', 'unsigned integer']
